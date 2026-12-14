@@ -31,16 +31,4 @@ On the web, the CSS default for `flex-direction` is **`"row"`**, so flex childre
 
 This is the opposite of the web: in React Native every `View` behaves like a column flex container by default, which is why a screen's sections naturally flow down the page. To lay children out horizontally (the web's default behavior), you must explicitly write `flexDirection: "row"` — for example in this lab's header, where the avatar and the name/course text sit side by side.
 
----
 
-### Quick checklist of what was demonstrated
-
-| Procedure step | Where in App.js |
-| --- | --- |
-| View + Text screen (name, course, short bio) | Header + "Short Bio" card |
-| Local image `require("./assets/profile.png")` circular | `styles.avatar` (76×76, borderRadius 38) |
-| Online image `source={{ uri }}` with explicit size | "Online Image" card (100% × 160) |
-| All styles in `StyleSheet.create()` | `const styles = StyleSheet.create({...})` |
-| Flexbox header / body / footer | `styles.header` (row), `styles.body` (flex: 1), `styles.footer` |
-| ScrollView with long bio + hobbies | `<ScrollView>` with "About Me" + "Hobbies" |
-| SafeAreaView + StatusBar | `react-native-safe-area-context` wrapper, `StatusBar` from `react-native` |

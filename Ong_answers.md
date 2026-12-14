@@ -1,8 +1,8 @@
 # Laboratory 6 — Written Answers
 
 **Course:** React Native (Expo) Layout and Display Components
-**Student:** Juan Dela Cruz
-**Date:** December 14, 2026
+**Student:** Aleksis Ong
+**Date:** December 12, 2026
 
 ---
 

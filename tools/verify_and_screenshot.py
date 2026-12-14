@@ -15,7 +15,7 @@ failed_requests = []
 with sync_playwright() as p:
     browser = p.chromium.launch()
     page = browser.new_page(viewport={"width": 390, "height": 844},
-                            device_scale_factor=2)
+                            device_scale_factor=3)
     page.on("console", lambda m: console_errors.append(m.text)
             if m.type == "error" else None)
     page.on("pageerror", lambda e: page_errors.append(str(e)))
